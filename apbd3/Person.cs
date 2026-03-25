@@ -6,7 +6,7 @@ public class Person
     private int id;
     private string name;
     private string surname;
-    private UserType userType;
+    protected UserType userType;
     private List<Device> devices;
 
     public Person(string name, string surname)
