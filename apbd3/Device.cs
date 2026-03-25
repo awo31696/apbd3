@@ -6,6 +6,8 @@ public class Device
     private int id;
     private string name;
     private bool isAvailable;
+    private List<Device> devices = new List<Device>();
+    
 
     public Device(string name)
     {        
@@ -13,6 +15,7 @@ public class Device
         staticId++;
         this.name = name;
         this.isAvailable = true;
+        this.devices.Add(this);
     }
 
     public int getId()
