@@ -8,5 +8,6 @@ public class Student : Person
     {
         userType = UserType.STUDENT;
         this.sNumber = sNumber;
+        devices = new List<Device>(2);
     }
 }
